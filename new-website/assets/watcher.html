@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Oil Tankers’ Watcher | Viktor Gradoux</title>
+<meta name="robots" content="noindex">
+<style>
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:#000;color:#fff;font-family:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh}
+a.back{position:fixed;top:14px;left:16px;z-index:2;color:#fff;opacity:.75;text-decoration:none;font-size:.9rem;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.12)}
+a.back:hover,a.back:focus-visible{opacity:1;background:rgba(255,255,255,.22)}
+video{display:block;width:100%;max-width:min(960px,100vw,calc((100vh - 40px)*1.481));height:auto;background:#000}
+p.credit{margin:8px 0 0;font-size:.72rem;opacity:.5}
+</style></head><body>
+<a class="back" href="../index.html">&larr; Back</a>
+<video id="v" controls playsinline preload="auto" poster="video/tankers-watcher-poster.jpg" aria-label="The Oil Tankers’ Watcher: which ships make the most money">
+  <source src="video/tankers-watcher.mp4" type="video/mp4">
+  Your browser cannot play this video. <a href="video/tankers-watcher.mp4">Download it</a>.
+</video>
+<p class="credit">Video: The Marine Network</p>
+<script>var v=document.getElementById('v');var p=v.play();if(p&&p.catch)p.catch(function(){});</script>
+</body></html>
