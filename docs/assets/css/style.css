@@ -458,3 +458,18 @@ p { margin: 0 0 1em; }
   .talks-with-photo:not([hidden]) { grid-template-columns: 1fr; }
   .talks-photo { max-width: 220px; }
 }
+
+/* Badge under the role line (pill link) */
+.badge {
+  display: inline-flex; align-items: center; gap: 7px;
+  margin: 0 0 18px; padding: 3px 13px 3px 10px;
+  font-family: var(--sans); font-size: .88rem; font-weight: 500; line-height: 1.2;
+  color: var(--accent-ink); background: var(--accent-soft);
+  border: 1px solid var(--rule); border-radius: 999px; text-decoration: none;
+  transition: border-color .15s, background-color .15s;
+}
+.badge:hover { border-color: var(--accent); text-decoration: none; }
+.badge:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.badge-ico { width: 24px; height: auto; flex: none; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .badge { color: var(--ink); } }
+.about-role:has(+ .badge) { margin-bottom: 14px; }
